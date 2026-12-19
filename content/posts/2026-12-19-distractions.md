@@ -28,6 +28,8 @@ It could be the most subtle thing. Something you may never think it is. Even you
 
 Us humans, at least me humans lol, are so lazy to really do something productive or worthy of time. And it's annoying. I know it. Yet I sometimes don't do anything about it. Even today morning, for example.
 
+(Even me writing this article itself is a distraction from the work I'm supposed to be doing lmao.)
+
 ## tl;dr
 
 Distractions are everywhere around us, and we need to be smart about identifying them and handling them as required. Simple as that.
