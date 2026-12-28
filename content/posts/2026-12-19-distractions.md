@@ -12,7 +12,7 @@ The main stuff we think of is Insta, TikTok, or whatever. And even if it is that
 
 The biggest distraction of mine that I found was Spotify.
 
-I have 72k mins this year in my Spotify Wrapped lol. And I was thinking, the fah.
+I have 72k mins this year in my Spotify Wrapped lol. And I was thinking, how even.
 
 And I have noticed this. Whenever I have a hard problem that I need to think about, I take such a long time. Because I listen to some songs, enjoy that, and continue on.
 

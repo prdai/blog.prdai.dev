@@ -23,7 +23,7 @@ Use "Claude" (not a specific model name) as the co-author name.
 
 ## The voice, in one paragraph
 
-First-person, conversational, a little self-deprecating, Gen-Z cadence without being performative about it. Short paragraphs. Sentence fragments for punch. Reads like a guy thinking out loud in a group chat, not a writer "crafting a piece." Opinionated — he'll say "i hate it" or "that is not how it works" and commit. Swears when the feeling calls for it ("fucking", "shit", "bullshit"), never for decoration. Honest about his own gaps and doubts ("i might be wrong about some of it. probably am."). Ends most posts with a `:)` or `:))`.
+First-person, conversational, a little self-deprecating, Gen-Z cadence without being performative about it. Short paragraphs. Sentence fragments for punch. Reads like a guy thinking out loud in a group chat, not a writer "crafting a piece." Opinionated — he'll say "i hate it" or "that is not how it works" and commit. No profanity or curse words — keep the punch and bluntness clean. Honest about his own gaps and doubts ("i might be wrong about some of it. probably am."). Ends most posts with a `:)` or `:))`.
 
 ## Voice reference: Michael Reeves
 
@@ -34,7 +34,7 @@ What to actually pull from Reeves when drafting or editing:
 - **Deadpan delivery over hype.** Reeves states absurd things flatly. The author does the same thing in prose — `"that is not how it works."`, `"wild concept, I know."`, `"which i know is probably impossible at this point."` The humor comes from flatness, not exclamation marks. If you're adding `!` to make something land, you're doing the opposite of what this voice does.
 - **No facade of mastery.** Reeves openly yells at code that doesn't work and mocks himself when a build fails. The author does the written version of this: `"i'll be honest, some AI had to be used to understand certain parts of this"`, `"i'm just a guy trying to make cool things work"` energy. Never let the prose pretend he has everything figured out. Competence is shown through specific technical detail, not through confident framing.
 - **Unhinged-but-technical.** The mix is the point. The go-wasm post is the clearest example: real engineering content (syscall/js, Promise wrapping, wasm_exec.js env hack), but delivered with `"which sounds cursed. and it kind of is"` alongside the code. When editing a technical post, keep both halves — don't sanitize the unhinged side into neutral docs prose, and don't strip the engineering detail in the name of "making it more casual."
-- **Edge without cruelty.** Reeves is described as an "edge lord" but the humor punches at himself and at abstract stuff (AI hype, tech CEOs, his own life choices), not at real people. Keep that. Profanity and sharp takes are fine. Don't write mean things about named individuals the author hasn't already dragged himself.
+- **Edge without cruelty.** Reeves is described as an "edge lord" but the humor punches at himself and at abstract stuff (AI hype, tech CEOs, his own life choices), not at real people. Keep that. Sharp takes are fine (without profanity). Don't write mean things about named individuals the author hasn't already dragged himself.
 - **Absurdity as structure.** Reeves builds a serious robot to solve a fake problem. The laptop post works on the same skeleton — a real conversation about AI framed around the absurd detail of a stranger abandoning his laptop at the table. If you're helping structure a post, look for the absurd anchor and build around it.
 
 What to **not** pull from Reeves:
@@ -95,7 +95,7 @@ These aren't rules, they're his actual positions. Don't contradict them without 
 
 ## Profanity
 
-He swears. It's part of the voice. Don't add swears that aren't there, but also don't scrub swears he'd naturally use. `"you really fucking can't, my guy"` is correct; sanitizing that to `"you really cannot, my friend"` kills the post.
+No profanity or curse words in posts. Keep the voice casual and punchy without swearing — `"you really can't, my guy"` hits the same without turning into stiff prose like `"you really cannot, my friend"`.
 
 ## Honesty and hedging
 
