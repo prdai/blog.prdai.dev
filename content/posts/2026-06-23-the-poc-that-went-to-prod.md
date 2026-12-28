@@ -16,7 +16,7 @@ The situation was a bit awkward. We were working with a set of middle men, and t
 
 And it was good. It was fine. Sorta.
 
-The main problem from the very start was that communication from the middle man side was shit. Just shit. So we had to fend for ourselves most of the time.
+The main problem from the very start was that communication from the middle man side was trash. Just trash. So we had to fend for ourselves most of the time.
 
 ## It Literally Says PoC in the Repo Name
 
@@ -42,7 +42,7 @@ Then I was talking to a friend from work. He was telling me about the project he
 
 But the point is, I watched him take the most advantage of the position he'd been put in. And that genuinely inspired me.
 
-That night, right after the conversation, I was like fuck it. I'm gonna do this. I'm gonna refactor and fix this fucking project up.
+That night, right after the conversation, I was like whatever, I'm gonna do this. I'm gonna refactor and fix this whole project up.
 
 So that's the start of the refactor. The project that, by the way, is still ongoing. I wanted closure from it. To finally call it a day. And I still couldn't, not properly. There are a few bugs left, but those are mostly a middle man issue at this point. Either way I'm not letting this post sit in my to-do list any longer lmao.
 
@@ -56,23 +56,23 @@ Before we get into any of it, let me tell you what this codebase looked like.
 
 Comments everywhere. Circular function calls, one nested inside another. Dead code everywhere. I had genuinely not seen a codebase like this. Or if I had, it's not one I'd wanna be caught dead in.
 
-A few days before the refactor I tried to troubleshoot an issue that got raised. And holy shit. There was no understanding this code. It was just a gonner. Done.
+A few days before the refactor I tried to troubleshoot an issue that got raised. And oh man. There was no understanding this code. It was just a gonner. Done.
 
 We actually considered dropping the entire thing and moving to a whole new system. But I didn't want to. That would've been the biggest migration we'd ever done. A full refactor is hard enough, now imagine doing it across systems. I didn't want that.
 
-Or maybe I just wanted the challenge? I don't know. Maybe I was inspired by my friend. Bro was working on microservices-level stuff, and here's my ass on this fuck ass thing.
+Or maybe I just wanted the challenge? I don't know. Maybe I was inspired by my friend. Bro was working on microservices-level stuff, and here I am stuck on this mess of a thing.
 
 But it's all about appreciating the position you're in. When I got started programming a few years back, I would've killed to be where I am now. Working on an actual "production" application. I can't tell you how hyped I would've been. And somewhere along the way I'd taken that for granted.
 
 That ended up being a weird motivator through all of this. It was for myself. :))
 
-Oh, and there was this whole thing where we'd shipped a really, really shitty update a few days before. The one I was troubleshooting. The middle men weren't happy about it, understandably. So them being rightfully bitchy about it was part of the motivation too lol.
+Oh, and there was this whole thing where we'd shipped a really, really bad update a few days before. The one I was troubleshooting. The middle men weren't happy about it, understandably. So them being rightfully mad about it was part of the motivation too lol.
 
 ## Starting by Hand
 
-I started off by literally going through the code. By hand. Just trying to understand what the hell was going on.
+I started off by literally going through the code. By hand. Just trying to understand what was even going on.
 
-There was so much random unwanted low-key shit in the root dir. Random scripts. So much of everything all at once. But not a functioning system. That part was clear.
+There was so much random unwanted junk in the root dir. Random scripts. So much of everything all at once. But not a functioning system. That part was clear.
 
 Then I started on some basic perf updates, since some pages were taking, what, two minutes to load? Minutes. To load a page. Crazy. I moved our databases, prod and dev, into the Mumbai region. We're on Cloudflare infra, and they'd been sitting all the way in Europe.
 
@@ -82,7 +82,7 @@ Then I deleted the useless files and set up knip, lefthook, and biome. Basic stu
 
 This was probably the single biggest thing I integrated.
 
-The existing CLAUDE.md was mid as hell. So I updated it as we went. And I got it to a point where it was basically leading the workflow. It would implement properly, ask me any questions it had, update and expand the test cases as needed, and use Claude, pi code and codex to verify the changes.
+The existing CLAUDE.md was super mid. So I updated it as we went. And I got it to a point where it was basically leading the workflow. It would implement properly, ask me any questions it had, update and expand the test cases as needed, and use Claude, pi code and codex to verify the changes.
 
 Subtle. But this sped up the development workflow like crazy.
 
@@ -92,13 +92,13 @@ The first big migration was moving off Server Actions onto tRPC v11. Mainly for 
 
 It was a bit scary. But not as scary as what came next. This one was actually fairly easy, surprisingly. Just a lot of good prompting lol.
 
-## The Database Migration That Scared the Shit Out of Me
+## The Database Migration That Actually Scared Me
 
 This was the biggest scare so far. A full database migration. From the old, stale version.
 
 And guess what. We hadn't updated our schema since I handed over the PoC. ;-; Somehow Claude never figured out how to do that the whole time? I genuinely don't understand how that happened. But because of it, the database was a mess. Empty columns. Absolute and utter mess.
 
-I was honestly surprised the system even worked the way it was. It was this join, that join, joins on joins, a barely surviving fucking system. Crazy that it ran at all.
+I was honestly surprised the system even worked the way it was. It was this join, that join, joins on joins, a barely surviving system. Crazy that it ran at all.
 
 But the refactor got done. We rebuilt the schema basically from scratch. Global cycles, a worker ledger, camelCase tables, 28 fresh indexes. One of the scariest ones I've done. We even had to seed and generate some data, because some of it just wasn't there. Historical data and stuff like that. So scary. But hey, we made it.
 
@@ -136,7 +136,7 @@ It's a very odd thing. Never thought it was possible lol.
 
 So how did all of this happen? How did this refactor end up successful, if you wanna call it that? Honestly, it came down to a few little things.
 
-- **A GitHub Project to manage the bugs and feature requests.** Tiny thing. Subtle. But fuck me, this was a killer advantage. Any bug the middle men mentioned, we put it on there. And it actually got tracked and maintained.
+- **A GitHub Project to manage the bugs and feature requests.** Tiny thing. Subtle. But man, this was a killer advantage. Any bug the middle men mentioned, we put it on there. And it actually got tracked and maintained.
 - **GitHub Issues for everything.** And I specifically required my Claude to go and update those issues, add comments, leave context for later implementations. So useful.
 - **Human review.** I set up a workflow where when a PR is in the draft state, I'd go review it, and the Claude instance would fix my comments, reply back, resolve them, and keep going.
 
@@ -144,15 +144,15 @@ Very subtle. But very good.
 
 ## What I Learned
 
-- Don't half ass shit lmao.
+- Don't do things halfway lmao.
 - Appreciate the opportunity you're given.
 - But for real, technically? I didn't learn much. It was just stuff I already knew existed, finally implemented. I never really coded any of it. It was entirely "agentic engineered" lol.
 
-My AI setup for all of this was a Max 20x Claude subscription. Crazy, I know. Privileged ass. (It's a shared one, bud.)
+My AI setup for all of this was a Max 20x Claude subscription. Crazy, I know. Super privileged. (It's a shared one, bud.)
 
 ## What's Next
 
-- I just want this done, honestly. At this point it's random features and random shit the client wants, and I can't be asked bro.
+- I just want this done, honestly. At this point it's random features and random stuff the client wants, and I can't be asked bro.
 - I want to try splitting the database into durable objects, to handle more concurrent requests, since D1 is single-threaded.
 - And I might actually consider a Rust rewrite if it ends up more performant. Compiles to wasm lol.
 

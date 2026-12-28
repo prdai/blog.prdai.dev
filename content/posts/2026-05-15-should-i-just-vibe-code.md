@@ -26,13 +26,13 @@ And it's not even just the big projects. Even my own dotfiles, I've started usin
 
 The math problem isn't theoretical for me. It's already eating into the stuff I thought I cared about.
 
-Like, the integrity. The dignity. The care. Yes, all real. I care about all of it. But at the end of the day, is that gonna get me that mf job I want?
+Like, the integrity. The dignity. The care. Yes, all real. I care about all of it. But at the end of the day, is that gonna get me the job I want?
 
 I don't think so. ;-;
 
 ## So Here's the Thing
 
-I haven't actually vibe coded a proper project and put it on my GitHub yet. I've used AI for shit like making this blog and other small stuff. Nothing I'd call a real agentic project shipped under my name.
+I haven't actually vibe coded a proper project and put it on my GitHub yet. I've used AI for things like making this blog and other small stuff. Nothing I'd call a real agentic project shipped under my name.
 
 (Also I think "vibe coded" is a bad way to call it anyway. Agentic engineering. Or whatever you wanna call it. Same idea, less of the meme baggage.)
 
@@ -40,7 +40,7 @@ But I've started one.
 
 My first actual properly agentic engineered [project](https://github.com/prdai/aws-nitro-attestation-verifier), where I'm basically just a reviewer reading the code Codex produces. I review it. I steer it. I'm not the one writing it line by line.
 
-And it has a really good tech stack. Terraform. EC2 Nitro Enclaves. Go. Stuff I have genuinely never touched before. And somehow? It all fucking works. I'm shipping faster than I ever have.
+And it has a really good tech stack. Terraform. EC2 Nitro Enclaves. Go. Stuff I have genuinely never touched before. And somehow? It all just works. I'm shipping faster than I ever have.
 
 I've also been using the same approach for little open source contributions on the side. That part is fine I guess, just doesn't hit the same. The satisfaction isn't there. But the output is.
 

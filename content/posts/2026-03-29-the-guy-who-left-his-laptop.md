@@ -62,7 +62,7 @@ A software architect will vibe code circles around me, and that's just how it is
 
 Which brings me to this whole "anyone can build an app now" narrative. Business owners coding their own products. And look, for MVPs? Sure. Throw something together with AI, ship it, see if the idea sticks. That's valid.
 
-But post-MVP? You really fucking can't, my guy. You just can't. You cannot build a sustainable, scalable system without at least one technical person who knows what they're doing steering the whole thing. The AI doesn't understand your edge cases, your scale requirements, your business constraints at that level. Someone has to. And that someone needs to actually understand software.
+But post-MVP? You really can't, my guy. You just can't. You cannot build a sustainable, scalable system without at least one technical person who knows what they're doing steering the whole thing. The AI doesn't understand your edge cases, your scale requirements, your business constraints at that level. Someone has to. And that someone needs to actually understand software.
 
 ## What Companies Want
 
@@ -73,23 +73,23 @@ From a company perspective, this AI boom makes perfect sense. They basically hav
 
 Either way, it's a win for them. Vibe coding is faster, more efficient, cheaper. From a business standpoint, it checks every box.
 
-But from my perspective, as a developer, as someone who actually gives a shit about this craft, I lose a part of myself every time I vibe code. I know that sounds dramatic. Maybe it is. But there's something about the small stuff. The small bugs. Going through the docs. Sitting with an error for an hour and actually understanding why it happened. That's what made me fall in love with programming.
+But from my perspective, as a developer, as someone who actually cares about this craft, I lose a part of myself every time I vibe code. I know that sounds dramatic. Maybe it is. But there's something about the small stuff. The small bugs. Going through the docs. Sitting with an error for an hour and actually understanding why it happened. That's what made me fall in love with programming.
 
 I've talked about this before and I'll probably keep talking about it. I'm not saying vibe coding is bad. But the enjoyment levels are just... so different. And I think if you're a developer who's actually passionate about this stuff, you owe it to yourself to keep doing things the hard way sometimes. Just to remember why you're here.
 
-Also, and this is the thing I keep coming back to, there will always be jobs for the people who don't just vibe code. The ones who genuinely know their shit. Who understand systems top to bottom. Those people are rare beasts and they'll stay rare. That's what I want to be. Whether I get there or not is a different question, but that's the goal.
+Also, and this is the thing I keep coming back to, there will always be jobs for the people who don't just vibe code. The ones who genuinely know their stuff. Who understand systems top to bottom. Those people are rare beasts and they'll stay rare. That's what I want to be. Whether I get there or not is a different question, but that's the goal.
 
 ## Layoffs and the AI Excuse
 
 He brought up the layoffs. "Companies are firing like crazy because of AI, right?"
 
-Yeah, they are. But most of it? I think it's performative bullshit.
+Yeah, they are. But most of it? I think it's performative nonsense.
 
 Here's what actually happened: companies over-hired massively during the boom. Now they need to correct. And "AI" is a beautiful, convenient excuse to justify cuts that were coming regardless. You fire a bunch of developers, Wall Street gives you a little stock bump because investors love an efficiency narrative, and everyone claps.
 
 Except then you realize you actually needed those people. And you hire them back. Which is literally what happened at some company I vaguely remember reading about. Fired devs, then had to bring them back because, surprise, you need developers to build and maintain software. Wild concept, I know.
 
-AI has an impact, I'm not denying that. But it's not this fucking big. It's being used as a scapegoat for decisions that have nothing to do with technology and everything to do with cleaning up the mess of over-hiring.
+AI has an impact, I'm not denying that. But it's not this big. It's being used as a scapegoat for decisions that have nothing to do with technology and everything to do with cleaning up the mess of over-hiring.
 
 ## AGI and Other Fairy Tales
 

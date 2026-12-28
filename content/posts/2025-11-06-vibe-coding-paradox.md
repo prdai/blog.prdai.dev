@@ -17,11 +17,11 @@ and when you finally solved it? that feeling was incredible. unbelievable. there
 
 got introduced to generative ai in april 2024 through chatgpt. i'd actually refused to use it before that. but then i was working with a friend who was using it, and it felt like so much power.
 
-it could fix problems so fucking fast. faster than i ever could. we finished that project in record time.
+it could fix problems so ridiculously fast. faster than i ever could. we finished that project in record time.
 
 few months later, started using github copilot through their student program. even crazier. the fact that it could write code in my codebase, understand different files, context-switch between them - felt like the next big thing. i remember being obsessed with their update logs, checking what new features they'd pushed.
 
-then a friend introduced me to claude code. started with claude pro, now i'm on claude max. basically paying a fuck ton of money to llms at this point.
+then a friend introduced me to claude code. started with claude pro, now i'm on claude max. basically paying a ton of money to llms at this point.
 
 ## but here's the thing
 
@@ -43,7 +43,7 @@ i'll get a ticket done super fast now. but what's the point? there's no satisfac
 
 there's this idea that anyone can vibe code now. but there are levels to this.
 
-your years of experience, your understanding of systems - that changes everything about how you use these tools. that's why i call bullshit on business owners thinking they can build entire applications through ai without any technical knowledge. even the best business person needs someone technical who actually understands what's happening under the hood.
+your years of experience, your understanding of systems - that changes everything about how you use these tools. that's why i don't buy it when business owners think they can build entire applications through ai without any technical knowledge. even the best business person needs someone technical who actually understands what's happening under the hood.
 
 ## the future
 
@@ -69,7 +69,7 @@ but i still use them. to keep up. to do more. it's a weird time.
 
 ## where i'm at now
 
-i've reduced my usage a lot compared to before, and i'll continue to. want to get to a point where i'm not heavily reliant on ai, even for basic shit.
+i've reduced my usage a lot compared to before, and i'll continue to. want to get to a point where i'm not heavily reliant on ai, even for basic stuff.
 
 i love coding, man. but all of this has made me view it on a task basis - let's get this done, let's get that done - without the actual satisfaction that i originally signed up for.
 

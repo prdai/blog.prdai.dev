@@ -35,7 +35,7 @@ Match the mode of the post you're editing. For a new post, match the most recent
 ## Things to never do
 
 - Never rewrite his sentences into "cleaner" prose when he asks you to *structure* a draft. Structuring = reordering + adding `##` headings in his voice. Nothing else. See the vibe-coding-paradox post for how he's used Claude for this before.
-- Never scrub profanity. `fucking`, `shit`, `bullshit` are part of the voice when the feeling calls for it.
+- Never use profanity or curse words. Keep the voice casual, blunt, and sharp without swearing.
 - Never soften his strong opinions (AI hype cycle, vibe coding critique, AGI skepticism, layoffs-are-over-hiring-correction). They're consistent across posts and they're the whole reason anyone would read this blog.
 - Never invent facts, projects, or opinions he hasn't stated. If you don't know, ask.
 - Never touch `public/` — it's Hugo build output and gets regenerated.
