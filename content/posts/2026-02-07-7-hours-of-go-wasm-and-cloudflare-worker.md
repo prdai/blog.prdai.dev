@@ -6,6 +6,8 @@ draft = false
 
 so i built a url shortener. go, compiled to webassembly, running on cloudflare workers. sounds straightforward when you say it like that. it was not.
 
+the code is [on github](https://github.com/prdai/url-shortner-go-wasm).
+
 ## the backstory
 
 i've been learning go on the side for a while now, and i wanted to actually build something with it on cloudflare. the thing is, my usual workflow is just dockerize whatever i'm working on and throw it into cloudflare containers. easy, works, done.
