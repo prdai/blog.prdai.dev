@@ -24,9 +24,9 @@ This has been hard for me to really accept. But it's very true. You have to do t
 
 ## The Technical Term
 
-Or in technical terms, a greedy algorithm (I had to get the name looked up, I forgot lol). At every step, you take the locally optimal choice.
+Or in technical terms, localized greedy whatever. Greedy algorithm, that's the one. I always forget the name lol.
 
-So when you're faced with options, take the best one. Then do it again at the next one.
+When you're faced with an option, just take the best and most optimal path. That's the whole thing.
 
 ## But Why Am I Doing This
 
