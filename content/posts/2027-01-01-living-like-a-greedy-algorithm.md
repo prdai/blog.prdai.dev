@@ -1,7 +1,7 @@
 +++
 title = 'living like a greedy algorithm'
 date = 2027-01-01T00:00:00+05:30
-draft = true
+draft = false
 +++
 
 So there's this thing I recently started doing more frequently. When I'm at a point where I have to decide something, I just pick the best and most optimal path from there. That's it.
